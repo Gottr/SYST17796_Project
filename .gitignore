@@ -1,0 +1,11 @@
+# NetBeans build output and machine-specific settings
+build/
+dist/
+nbproject/private/
+
+# Visual Paradigm backup files
+*.bak_*
+*.vpp~*
+
+# Visual Paradigm pointer file (holds a local path)
+vpproject/
